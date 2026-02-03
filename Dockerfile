@@ -4,5 +4,5 @@ COPY package*.json ./
 RUN npm install
 COPY . .
 RUN npm run build
-FROM ngnix:latest AS deployer
-COPY --from=installer /app/build /app/build/usr/share/nginx/html
+FROM nginx:latest AS deployer
+COPY --from=installer /app/build /usr/share/nginx/html
