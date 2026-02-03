@@ -57,3 +57,4 @@ stages:
           --registry-username day10demomanju  \
           --registry-password 8BnyjyF8DEofJBOCcqMm2Csyo6F8FjUvTj7BRM7Aw03FFa9K8ujLJQQJ99CBACGhslBEqg7NAAACAZCRt41Y \
           --dns-name-label Unsecure
+          --os-type Linux
